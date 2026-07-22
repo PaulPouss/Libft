@@ -1,13 +1,117 @@
 *This project has been created as part of the 42 curriculum by Ppousser.*
 
-Description:
+Libft
+About
 
-The goal of the project is to create a library. First part are general functions, second part is concentrated on strings function, and lastly, third part is focused on linked lists.
+Libft is the first project of the 42 curriculum. The goal is to recreate a selection of standard C library functions while implementing additional utility functions that will be useful throughout future projects.
 
-Instructions:
+This project aims to develop a deeper understanding of the C language, memory management, pointers, strings, linked lists, and the importance of writing clean, reusable code.
 
-This project compiles with the flags -Wall -Werror -Wextra. The commande "make" from the makefile compiles automatically. Make re clean and re compiles to save any change done in the files.
+Features
 
-Resources:
+The library includes:
 
-Most of the information of the first part functions were find on the terminal manual of each function. For the second and third part, W3school was a huge helper, but also commrades who already knew about linked lists. I asked the AI to explain how to read a new error i encountered on ft_itoa.c, and that is the only occurence i used an AI.
+Reimplementations of standard libc functions
+Memory manipulation functions
+String manipulation functions
+Character classification and conversion functions
+Memory allocation utilities
+Number conversion functions
+File descriptor output functions
+Bonus linked list functions
+
+Examples of implemented functions include:
+
+ft_memset
+ft_bzero
+ft_memcpy
+ft_memmove
+ft_memchr
+ft_memcmp
+ft_strlen
+ft_strdup
+ft_strchr
+ft_strrchr
+ft_strncmp
+ft_strnstr
+ft_strjoin
+ft_split
+ft_strtrim
+ft_substr
+ft_itoa
+ft_atoi
+ft_calloc
+ft_putchar_fd
+ft_putstr_fd
+ft_putendl_fd
+ft_putnbr_fd
+
+Bonus:
+
+ft_lstnew
+ft_lstadd_front
+ft_lstadd_back
+ft_lstlast
+ft_lstsize
+ft_lstdelone
+ft_lstclear
+ft_lstiter
+ft_lstmap
+Project Structure
+.
+├── Makefile
+├── libft.h
+├── *.c
+└── bonus/
+Compilation
+
+Compile the library using:
+
+make
+
+Compile the bonus part:
+
+make bonus
+
+Remove object files:
+
+make clean
+
+Remove object files and the library:
+
+make fclean
+
+Rebuild everything:
+
+make re
+Usage
+
+Include the header in your project:
+
+#include "libft.h"
+
+Compile your program with the generated library:
+
+cc main.c -L. -lft
+
+or
+
+cc main.c libft.a
+Learning Objectives
+
+Through this project I learned how to:
+
+Write robust C functions from scratch.
+Manipulate pointers and dynamic memory safely.
+Understand how common standard library functions work internally.
+Create and use a static library.
+Organize a reusable codebase.
+Follow the 42 coding standard (Norminette).
+Technologies
+Language: C
+Compiler: cc
+Build system: Makefile
+Standard: C99 (42-compatible)
+Author
+
+Developed as part of the 42 School curriculum.
